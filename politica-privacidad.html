@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad de Tiqueti</title>
+<style>
+  :root { --ink:#1a1b23; --muted:#5a5c71; --primary:#4f5bd5; --teal:#0f766e; --bg:#f6f6fb; }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:32px 16px 64px; background:var(--bg); color:var(--ink);
+         font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif; line-height:1.65; }
+  main { max-width: 860px; margin: 0 auto; background:#fff; border-radius:20px;
+         padding: 40px 44px; box-shadow: 0 12px 34px rgba(26,27,35,.08); }
+  header { display:flex; align-items:center; gap:14px; margin-bottom: 8px; }
+  .logo { width:52px; height:52px; border-radius:15px; flex:none;
+          background: linear-gradient(135deg,#14B8A6,#0F5E59); display:flex; align-items:center; justify-content:center; }
+  h1 { font-size: 30px; margin: 0; letter-spacing: -.5px; }
+  .updated { color: var(--muted); font-size: 14px; margin: 0 0 26px; }
+  h2 { font-size: 20px; margin: 30px 0 8px; color: var(--primary); }
+  h3 { font-size: 16px; margin: 18px 0 4px; }
+  p, li { font-size: 15.5px; }
+  ul { padding-left: 22px; margin: 8px 0; }
+  li { margin-bottom: 6px; }
+  a { color: var(--primary); }
+  .note { background:#f0f7f6; border-left:4px solid var(--teal); padding:12px 16px; border-radius:8px; margin:14px 0; }
+  .box { background:#f6f6fb; border-radius:12px; padding:14px 18px; margin:14px 0; }
+  footer { margin-top: 34px; padding-top: 18px; border-top: 1px solid #e6e8f0; color: var(--muted); font-size: 14px; }
+  @media (max-width: 600px) { main { padding: 26px 20px; } h1 { font-size: 24px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 108 108" width="46" height="46">
+        <g transform="translate(54 54) rotate(-5) scale(1.65) translate(-58.3 -53)">
+          <path fill="#FFFFFF" d="M37,31a4,4 0 0 1 4,-4H67a4,4 0 0 1 4,4V69l-4.25,-3l-4.25,3l-4.25,-3l-4.25,3l-4.25,-3l-4.25,3l-4.25,-3l-4.25,3Z"/>
+          <path fill="#0F766E" d="M43,37h22v2h-22z M43,43h22v2h-22z M43,49h14v2h-14z"/>
+          <path fill="#FFA03C" d="M79.52,52.07 L79.34,60.17 L73.64,60.4 L72.19,78.5 L64.12,78.93 L64.16,60.82 L58.48,61.13 L58.7,52.11 Z"/>
+        </g>
+      </svg>
+    </div>
+    <h1>Política de privacidad de Tiqueti</h1>
+  </header>
+  <p class="updated">Última actualización: 28 de diciembre de 2026</p>
+
+  <p>Esta política explica qué hace Tiqueti (paquete <strong>com.tiqueti.app</strong>) con tu información
+  cuando usas la aplicación en Android. Tiqueti es una app para guardar, escanear, organizar y
+  consultar tiquets, facturas y garantías.</p>
+
+  <div class="box">
+    <strong>Responsable del tratamiento:</strong> [NOMBRE DEL DESARROLLADOR]<br>
+    <strong>Contacto de privacidad:</strong> <a href="mailto:[CORREO DE PRIVACIDAD]">[CORREO DE PRIVACIDAD]</a>
+  </div>
+
+  <h2>1. Resumen rápido</h2>
+  <ul>
+    <li>Tus tiquets, fotos, PDF, importes, notas, categorías y ajustes se guardan <strong>en tu dispositivo</strong>. No se envían a servidores del desarrollador.</li>
+    <li>El escaneo y la lectura de texto (OCR) se hacen <strong>en el dispositivo</strong> con ML Kit de Google.</li>
+    <li>La app usa <strong>Firebase Crashlytics, Analytics y Remote Config</strong> de Google para registrar fallos, estadísticas básicas de uso y comprobar si hay una versión mínima obligatoria.</li>
+    <li><strong>No hay anuncios</strong>, no vendemos datos y no pedimos registro ni cuenta de usuario.</li>
+    <li>Las copias de seguridad y exportaciones (ZIP o CSV) solo se crean cuando tú lo decides, en la carpeta o servicio que elijas.</li>
+  </ul>
+
+  <h2>2. Datos que se quedan en tu dispositivo</h2>
+  <p>Para que la app funcione, Tiqueti guarda localmente:</p>
+  <ul>
+    <li>Los tiquets y sus adjuntos (fotos o PDF), fecha, importe, comercio, notas, categoría, carpeta, subcarpetas y plazos de garantía.</li>
+    <li>Tus preferencias: categorías, iconos, ajustes de recordatorios, copia de seguridad y bloqueo.</li>
+    <li>El PIN de bloqueo, si lo activas. Se almacena cifrado en el dispositivo y no se envía fuera de él.</li>
+    <li>Las plantillas o datos biométricos no se almacenan en la app: la huella o el rostro los gestiona el sistema Android.</li>
+  </ul>
+  <p>Estos datos no son accesibles para el desarrollador. Puedes eliminarlos borrando los tiquets desde la app, borrando los datos de la app en los ajustes de Android o desinstalándola.</p>
+
+  <h2>3. Escaneo, cámara y reconocimiento de texto</h2>
+  <p>Cuando escaneas o haces una foto a un tiquet, la imagen se procesa en tu dispositivo mediante las
+  bibliotecas de Google ML Kit (escáner de documentos y reconocimiento de texto) para detectar bordes,
+  recortar la imagen y leer la fecha y el importe. Esas imágenes no se envían al desarrollador.</p>
+  <p>La cámara se usa únicamente cuando tú decides escanear o hacer una foto. La app no accede a la cámara en segundo plano.</p>
+
+  <h2>4. Copias de seguridad, exportaciones y carpeta de Drive</h2>
+  <p>Si activas la copia de seguridad automática o usas «Exportar», la app crea un archivo ZIP (o CSV)
+  en la carpeta, tarjeta SD, almacenamiento del dispositivo o servicio en la nube que tú elijas
+  (por ejemplo, Google Drive). Esa copia queda bajo tu control y se rige también por las condiciones
+  y la política de privacidad del servicio donde la guardes. El desarrollador no recibe ni accede a
+  esas copias.</p>
+
+  <h2>5. Búsqueda y descarga de iconos (Iconify)</h2>
+  <p>La app incluye un selector de iconos. Si buscas o descargas un icono, la app envía el texto de
+  búsqueda al servicio Iconify (<a href="https://api.iconify.design" rel="noopener">api.iconify.design</a>)
+  y descarga el icono elegido. Esa petición incluye tu dirección IP y datos técnicos habituales de
+  cualquier conexión a internet. No se envían tiquets, importes, notas ni datos de tu cuenta.
+  Los iconos descargados se guardan en tu dispositivo.</p>
+
+  <h2>6. Servicios de Google (Firebase)</h2>
+  <p>La app utiliza los siguientes servicios de Google Ireland Limited / Google LLC como proveedores
+  de servicios:</p>
+  <h3>Firebase Crashlytics</h3>
+  <p>Recoge informes de fallos y errores: traza de la pila, modelo de dispositivo, versión de Android,
+  versión de la app, estado de la app en el momento del fallo, identificadores de instalación y
+  registros técnicos. Se usa para detectar y corregir fallos (finalidad: analítica y funcionamiento de la app).</p>
+  <h3>Firebase Analytics</h3>
+  <p>Recoge eventos básicos de uso y datos técnicos: aperturas de la app, sesiones, modelo de
+  dispositivo, sistema operativo, idioma, versión de la app e identificadores de instalación o de
+  instancia de la app. Se usa para entender cómo se utiliza la app y mejorarla (finalidad: analítica).
+  No se usa para publicidad ni para crear perfiles publicitarios.</p>
+  <h3>Firebase Remote Config</h3>
+  <p>Descarga parámetros de configuración (por ejemplo, la versión mínima permitida y el mensaje de
+  actualización). La petición incluye datos técnicos e identificadores de instalación de Firebase.
+  Se usa para mantener la app actualizada y segura.</p>
+  <p>Estos servicios pueden implicar transferencias internacionales de datos amparadas por el Marco
+  de Privacidad de Datos UE-EE. UU. y las cláusulas contractuales tipo de Google. Más información:
+  <a href="https://firebase.google.com/support/privacy" rel="noopener">firebase.google.com/support/privacy</a> y
+  <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a>.</p>
+
+  <h2>7. Permisos y funciones del dispositivo</h2>
+  <ul>
+    <li><strong>Internet:</strong> necesario para Firebase (Crashlytics, Analytics, Remote Config) y para la búsqueda de iconos.</li>
+    <li><strong>Notificaciones:</strong> solo si activas el recordatorio mensual o los avisos de garantía. Puedes desactivarlas en los ajustes de Android.</li>
+    <li><strong>Biometría (huella o rostro):</strong> solo si activas el desbloqueo biométrico. Lo gestiona Android; la app solo recibe si la autenticación fue correcta.</li>
+    <li><strong>Cámara y archivos:</strong> se usan a través de los selectores y la cámara del sistema cuando tú decides escanear, hacer una foto o adjuntar un JPG o PDF.</li>
+  </ul>
+
+  <h2>8. Para qué usamos la información y base jurídica</h2>
+  <ul>
+    <li><strong>Prestar el servicio</strong> (guardar y organizar tus tiquets): ejecución de la relación con el usuario; los datos se quedan en tu dispositivo.</li>
+    <li><strong>Estabilidad y mejora</strong> (Crashlytics y Analytics): interés legítimo en mantener la app segura y funcional, y en mejorarla.</li>
+    <li><strong>Control de versión mínima</strong> (Remote Config): interés legítimo en evitar versiones obsoletas o inseguras.</li>
+  </ul>
+  <p>No se toman decisiones automatizadas con efectos jurídicos sobre ti y no se elaboran perfiles publicitarios.</p>
+
+  <h2>9. Conservación de los datos</h2>
+  <ul>
+    <li>Los datos locales se conservan hasta que los borras en la app, borras sus datos o desinstalas Tiqueti.</li>
+    <li>Los datos de Crashlytics y Analytics se conservan durante los plazos configurados en Firebase (por defecto, según las políticas de retención de Google).</li>
+    <li>Las copias ZIP o CSV se conservan en la ubicación que elijas hasta que tú las borres.</li>
+  </ul>
+
+  <h2>10. Destinatarios y terceros</h2>
+  <p>No vendemos ni alquilamos tus datos. Solo se comparten con:</p>
+  <ul>
+    <li>Google (Firebase Crashlytics, Analytics, Remote Config y ML Kit) como proveedor de servicios.</li>
+    <li>Iconify, solo el texto de búsqueda de iconos y datos técnicos de la conexión, si usas el selector de iconos.</li>
+    <li>El servicio de almacenamiento que elijas para tus copias (por ejemplo, Google Drive), cuando tú lo indicas.</li>
+    <li>Autoridades públicas cuando exista una obligación legal.</li>
+  </ul>
+
+  <h2>11. Seguridad</h2>
+  <p>El PIN se guarda cifrado en el dispositivo y las comunicaciones con Firebase viajan cifradas
+  (HTTPS/TLS). Ninguna medida es infalible, pero la app está diseñada para que la mayor parte de tu
+  información no salga de tu móvil. Las copias ZIP y CSV no van cifradas por la app: su protección
+  depende de la carpeta o servicio donde las guardes.</p>
+
+  <h2>12. Tus derechos</h2>
+  <p>Puedes solicitar acceso, rectificación, supresión, oposición, limitación o portabilidad de tus
+  datos escribiendo a <a href="mailto:[CORREO DE PRIVACIDAD]">[CORREO DE PRIVACIDAD]</a>.
+  Como los tiquets se guardan en tu dispositivo, el desarrollador no puede acceder a ellos; para los
+  datos de diagnóstico puedes pedir su eliminación por ese correo. También puedes reclamar ante la
+  Agencia Española de Protección de Datos (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>)
+  o la autoridad de protección de datos de tu país.</p>
+
+  <h2>13. Mayores de edad</h2>
+  <p>Tiqueti está dirigida exclusivamente a personas mayores de 18 años y no recopilamos
+  conscientemente datos de menores de edad.</p>
+
+  <h2>14. Cambios en esta política</h2>
+  <p>Podemos actualizar esta política para reflejar cambios en la app o en la normativa. Publicaremos
+  la versión vigente con su fecha de actualización y, si los cambios son importantes, lo indicaremos
+  en la app o en la ficha de Google Play.</p>
+
+  <div class="note">
+    Esta política debe publicarse en una URL pública y accesible (por ejemplo, GitHub Pages, Firebase
+    Hosting o Google Sites) e indicarse en Google Play Console. Antes de publicarla, sustituye
+    <strong>[NOMBRE DEL DESARROLLADOR]</strong> y <strong>[CORREO DE PRIVACIDAD]</strong>.
+  </div>
+
+  <footer>
+    Tiqueti · Paquete com.tiqueti.app · Esta política no cubre los servicios de terceros, que se rigen
+    por sus propias políticas.
+  </footer>
+</main>
+</body>
+</html>
